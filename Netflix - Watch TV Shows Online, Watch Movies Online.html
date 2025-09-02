@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<!-- saved from url=(0058)https://readdy.link/share/c204ff566e973a929e4dfc56d1578d18 -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script type="text/javascript" crossorigin="anonymous" async="" src="./Netflix - Watch TV Shows Online, Watch Movies Online_files/array.js.download"></script><script src="./Netflix - Watch TV Shows Online, Watch Movies Online_files/e.js.download"></script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix - Watch TV Shows Online, Watch Movies Online</title>
+    <script src="./Netflix - Watch TV Shows Online, Watch Movies Online_files/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./Netflix - Watch TV Shows Online, Watch Movies Online_files/css2" rel="stylesheet">
+    <link rel="stylesheet" href="./Netflix - Watch TV Shows Online, Watch Movies Online_files/remixicon.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#e50914',
+                        secondary: '#221f1f'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+        
+        .scroll-container {
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+        }
+        
+        .scroll-container::-webkit-scrollbar {
+            display: none;
+        }
+        
+        .content-row {
+            scroll-behavior: smooth;
+        }
+        
+        .thumbnail-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .thumbnail-hover:hover {
+            transform: scale(1.05);
+            z-index: 10;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(to right, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0.1) 100%);
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.16 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0px}.bottom-0{bottom:0px}.bottom-2{bottom:0.5rem}.left-0{left:0px}.left-2{left:0.5rem}.right-0{right:0px}.top-0{top:0px}.top-2{top:0.5rem}.z-10{z-index:10}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mt-16{margin-top:4rem}.mt-2{margin-top:0.5rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-1{height:0.25rem}.h-36{height:9rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-8{height:2rem}.h-full{height:100%}.h-screen{height:100vh}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-64{width:16rem}.w-8{width:2rem}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-6xl{max-width:72rem}.flex-shrink-0{flex-shrink:0}.cursor-pointer{cursor:pointer}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-8{gap:2rem}.space-x-2 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.5rem * var(--tw-space-x-reverse));margin-left:calc(0.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-4 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1rem * var(--tw-space-x-reverse));margin-left:calc(1rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-6 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1.5rem * var(--tw-space-x-reverse));margin-left:calc(1.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-8 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(2rem * var(--tw-space-x-reverse));margin-left:calc(2rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-12 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(3rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(3rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.whitespace-nowrap{white-space:nowrap}.\!rounded-button{border-radius:8px !important}.rounded{border-radius:8px}.rounded-full{border-radius:9999px}.rounded-b{border-bottom-right-radius:8px;border-bottom-left-radius:8px}.border{border-width:1px}.border-gray-600{--tw-border-opacity:1;border-color:rgb(75 85 99 / var(--tw-border-opacity, 1))}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.bg-gray-600{--tw-bg-opacity:1;background-color:rgb(75 85 99 / var(--tw-bg-opacity, 1))}.bg-gray-800{--tw-bg-opacity:1;background-color:rgb(31 41 55 / var(--tw-bg-opacity, 1))}.bg-gray-900{--tw-bg-opacity:1;background-color:rgb(17 24 39 / var(--tw-bg-opacity, 1))}.bg-primary{--tw-bg-opacity:1;background-color:rgb(229 9 20 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-opacity-0{--tw-bg-opacity:0}.bg-opacity-70{--tw-bg-opacity:0.7}.bg-opacity-80{--tw-bg-opacity:0.8}.bg-opacity-90{--tw-bg-opacity:0.9}.object-cover{object-fit:cover}.object-top{object-position:top}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-4{padding-left:1rem;padding-right:1rem}.px-8{padding-left:2rem;padding-right:2rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-12{padding-top:3rem;padding-bottom:3rem}.py-16{padding-top:4rem;padding-bottom:4rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-4{padding-bottom:1rem}.font-\[\'Pacifico\'\]{font-family:'Pacifico'}.text-2xl{font-size:1.5rem;line-height:2rem}.text-5xl{font-size:3rem;line-height:1}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.leading-relaxed{line-height:1.625}.text-black{--tw-text-opacity:1;color:rgb(0 0 0 / var(--tw-text-opacity, 1))}.text-gray-200{--tw-text-opacity:1;color:rgb(229 231 235 / var(--tw-text-opacity, 1))}.text-gray-300{--tw-text-opacity:1;color:rgb(209 213 219 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-primary{--tw-text-opacity:1;color:rgb(229 9 20 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.opacity-0{opacity:0}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:border-gray-400:hover{--tw-border-opacity:1;border-color:rgb(156 163 175 / var(--tw-border-opacity, 1))}.hover\:bg-gray-200:hover{--tw-bg-opacity:1;background-color:rgb(229 231 235 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-500:hover{--tw-bg-opacity:1;background-color:rgb(107 114 128 / var(--tw-bg-opacity, 1))}.hover\:text-gray-300:hover{--tw-text-opacity:1;color:rgb(209 213 219 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:bg-opacity-30{--tw-bg-opacity:0.3}.group:hover .group-hover\:opacity-100{opacity:1}@media (min-width: 768px){.md\:flex{display:flex}.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.md\:text-6xl{font-size:3.75rem;line-height:1}}</style><link type="image/png" rel="icon" href="https://public.readdy.ai/gen_page/readdy-logo.png"><link rel="stylesheet" href="./Netflix - Watch TV Shows Online, Watch Movies Online_files/css2(1)"></head>
+<body class="bg-black text-white">
+    <header class="fixed top-0 left-0 right-0 z-50 bg-black bg-opacity-90 backdrop-blur-sm">
+        <div class="flex items-center justify-between px-8 py-4">
+            <div class="flex items-center space-x-8">
+                <div class="text-primary text-2xl font-[&#39;Pacifico&#39;] font-bold">Netflix</div>
+                <nav class="hidden md:flex space-x-6">
+                    <a href="https://readdy.link/share/c204ff566e973a929e4dfc56d1578d18#" class="text-white hover:text-gray-300 transition-colors">Home</a>
+                    <a href="https://readdy.link/share/c204ff566e973a929e4dfc56d1578d18#" class="text-gray-300 hover:text-white transition-colors">TV Shows</a>
+                    <a href="https://readdy.link/share/c204ff566e973a929e4dfc56d1578d18#" class="text-gray-300 hover:text-white transition-colors">Movies</a>
+                    <a href="https://readdy.link/share/c204ff566e973a929e4dfc56d1578d18#" class="text-gray-300 hover:text-white transition-colors">New &amp; Popular</a>
+                    <a href="https://readdy.link/share/c204ff566e973a929e4dfc56d1578d18#" class="text-gray-300 hover:text-white transition-colors">My List</a>
+                </nav>
+            </div>
+            
+            <div class="flex items-center space-x-4">
+                <div class="w-6 h-6 flex items-center justify-center cursor-pointer">
+                    <i class="ri-search-line text-white hover:text-gray-300"></i>
+                </div>
+                <div class="w-6 h-6 flex items-center justify-center cursor-pointer">
+                    <i class="ri-notification-line text-white hover:text-gray-300"></i>
+                </div>
+                <div class="w-8 h-8 bg-primary rounded overflow-hidden">
+                    <img src="./Netflix - Watch TV Shows Online, Watch Movies Online_files/search-image" alt="Profile" class="w-full h-full object-cover object-top">
+                </div>
+                <div class="w-4 h-4 flex items-center justify-center cursor-pointer">
+                    <i class="ri-arrow-down-s-line text-white"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="relative h-screen flex items-center" style="background-image: url(&#39;https://readdy.ai/api/search-image?query=cinematic%20movie%20scene%20with%20dramatic%20lighting%2C%20epic%20fantasy%20landscape%20with%20mountains%20and%20mystical%20atmosphere%2C%20dark%20moody%20colors%20with%20golden%20highlights%2C%20professional%20film%20photography%2C%20high%20contrast%2C%20Netflix%20original%20series%20style&amp;width=1920&amp;height=1080&amp;seq=hero1&amp;orientation=landscape&#39;); background-size: cover; background-position: center;">
+            <div class="absolute inset-0 hero-gradient"></div>
+            <div class="relative z-10 w-full px-8 max-w-2xl">
+                <div class="mb-4">
+                    <span class="bg-gray-800 bg-opacity-80 px-2 py-1 text-sm rounded">TV-MA</span>
+                </div>
+                <h1 class="text-5xl md:text-6xl font-bold mb-4">Stranger Things</h1>
+                <p class="text-lg mb-6 text-gray-200 leading-relaxed">When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces and one strange little girl. This thrilling series explores the dark secrets of Hawkins, Indiana.</p>
+                <div class="flex space-x-4">
+                    <button class="bg-white text-black px-8 py-3 !rounded-button font-semibold flex items-center space-x-2 hover:bg-gray-200 transition-colors whitespace-nowrap">
+                        <div class="w-5 h-5 flex items-center justify-center">
+                            <i class="ri-play-fill text-black"></i>
+                        </div>
+                        <span>Play</span>
+                    </button>
+                    <button class="bg-gray-600 bg-opacity-70 text-white px-8 py-3 !rounded-button font-semibold flex items-center space-x-2 hover:bg-gray-500 transition-colors whitespace-nowrap">
+                        <div class="w-5 h-5 flex items-center justify-center">
+                            <i class="ri-information-line text-white"></i>
+                        </div>
+                        <span>More Info</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-12 px-8 space-y-12">
+            <div class="content-section">
+                <h2 class="text-2xl font-semibold mb-6">Trending Now</h2>
+                <div class="relative">
+                    <div class="flex space-x-4 overflow-x-auto scroll-container content-row pb-4" id="trending-row">
+                        <div class="flex-shrink-0 w-64 thumbnail-hover cursor-pointer">
+                            <div class="relative group">
+                                <img src="./Netflix - Watch TV Shows Online, Watch Movies Online_files/search-image(1)" alt="The Night Agent" class="w-full h-36 object-cover object-top rounded">
+                                <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all rounded"></div>
+                                <div class="absolute bottom-2 left-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <div class="w-8 h-8 bg-white rounded-full flex items-center justify-center">
+                                        <i class="ri-play-fill text-black"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="mt-2 font-medium">The Night Agent</h3>
+                        </div>
+                        
+                        <div class="flex-shrink-0 w-64 thumbnail-hover cursor-pointer">
+                            <div class="relative group">
+                                <img src="./Netflix - Watch TV Shows Online, Watch Movies Online_files/search-image(2)" alt="Bridgerton" class="w-full h-36 object-cover object-top rounded">
+                                <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all rounded"></div>
+                                <div class="absolute bottom-2 left-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <div class="w-8 h-8 bg-white rounded-full flex items-center justify-center">
+                                        <i class="ri-play-fill text-black"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="mt-2 font-medium">Bridgerton</h3>
+                        </div>
+                        
+                        <div class="flex-shrink-0 w-64 thumbnail-hover cursor-pointer">
+                            <div class="relative group">
+                                <img src="./Netflix - Watch TV Shows Online, Watch Movies Online_files/search-image(3)" alt="Black Mirror" class="w-full h-36 object-cover object-top rounded">
+                                <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all rounded"></div>
+                                <div class="absolute bottom-2 left-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <div class="w-8 h-8 bg-white rounded-full flex items-center justify-center">
+                                        <i class="ri-play-fill text-black"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="mt-2 font-medium">Black Mirror</h3>
+                        </div>
+                        
+                        <div class="flex-shrink-0 w-64 thumbnail-hover cursor-pointer">
+                            <div class="relative group">
+                                <img src="./Netflix - Watch TV Shows Online, Watch Movies Online_files/search-image(4)" alt="Ozark" class="w-full h-36 object-cover object-top rounded">
+                                <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all rounded"></div>
+                                <div class="absolute bottom-2 left-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <div class="w-8 h-8 bg-white rounded-full flex items-center justify-center">
+                                        <i class="ri-play-fill text-black"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="mt-2 font-medium">Ozark</h3>
+                        </div>
+                        
+                        <div class="flex-shrink-0 w-64 thumbnail-hover cursor-pointer">
+                            <div class="relative group">
+                                <img src="./Netflix - Watch TV Shows Online, Watch Movies Online_files/search-image(5)" alt="The Witcher" class="w-full h-36 object-cover object-top rounded">
+                                <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all rounded"></div>
+                                <div class="absolute bottom-2 left-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <div class="w-8 h-8 bg-white rounded-full flex items-center justify-center">
+                                        <i class="ri-play-fill text-black"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="mt-2 font-medium">The Witcher</h3>
+                        </div>
+                        
+                        <div class="flex-shrink-0 w-64 thumbnail-hover cursor-pointer">
+                            <div class="relative group">
+                                <img src="./Netflix - Watch TV Shows Online, Watch Movies Online_files/search-image(6)" alt="You" class="w-full h-36 object-cover object-top rounded">
+                                <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all rounded"></div>
+                                <div class="absolute bottom-2 left-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <div class="w-8 h-8 bg-white rounded-full flex items-center justify-center">
+                                        <i class="ri-play-fill text-black"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="mt-2 font-medium">You</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h2 class="text-2xl font-semibold mb-6">Continue Watching for John</h2>
+                <div class="relative">
+                    <div class="flex space-x-4 overflow-x-auto scroll-container content-row pb-4" id="continue-row">
+                        <div class="flex-shrink-0 w-64 thumbnail-hover cursor-pointer">
+                            <div class="relative group">
+                                <img src="./Netflix - Watch TV Shows Online, Watch Movies Online_files/search-image(7)" alt="Stranger Things" class="w-full h-36 object-cover object-top rounded">
+                                <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all rounded"></div>
+                                <div class="absolute bottom-0 left-0 right-0 h-1 bg-gray-600 rounded-b">
+                                    <div class="h-full bg-primary rounded-b" style="width: 65%"></div>
+                                </div>
+                                <div class="absolute bottom-2 left-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <div class="w-8 h-8 bg-white rounded-full flex items-center justify-center">
+                                        <i class="ri-play-fill text-black"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="mt-2 font-medium">Stranger Things</h3>
+                            <p class="text-sm text-gray-400">S4:E6 "The Dive"</p>
+                        </div>
+                        
+                        <div class="flex-shrink-0 w-64 thumbnail-hover cursor-pointer">
+                            <div class="relative group">
+                                <img src="./Netflix - Watch TV Shows Online, Watch Movies Online_files/search-image(8)" alt="Money Heist" class="w-full h-36 object-cover object-top rounded">
+                                <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all rounded"></div>
+                                <div class="absolute bottom-0 left-0 right-0 h-1 bg-gray-600 rounded-b">
+                                    <div class="h-full bg-primary rounded-b" style="width: 30%"></div>
+                                </div>
+                                <div class="absolute bottom-2 left-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <div class="w-8 h-8 bg-white rounded-full flex items-center justify-center">
+                                        <i class="ri-play-fill text-black"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="mt-2 font-medium">Money Heist</h3>
+                            <p class="text-sm text-gray-400">S2:E3 "Strike the Tent"</p>
+                        </div>
+                        
+                        <div class="flex-shrink-0 w-64 thumbnail-hover cursor-pointer">
+                            <div class="relative group">
+                                <img src="./Netflix - Watch TV Shows Online, Watch Movies Online_files/search-image(9)" alt="The Crown" class="w-full h-36 object-cover object-top rounded">
+                                <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all rounded"></div>
+                                <div class="absolute bottom-0 left-0 right-0 h-1 bg-gray-600 rounded-b">
+                                    <div class="h-full bg-primary rounded-b" style="width: 85%"></div>
+                                </div>
+                                <div class="absolute bottom-2 left-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <div class="w-8 h-8 bg-white rounded-full flex items-center justify-center">
+                                        <i class="ri-play-fill text-black"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="mt-2 font-medium">The Crown</h3>
+                            <p class="text-sm text-gray-400">S5:E8 "Gunpowder"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h2 class="text-2xl font-semibold mb-6">Popular on Netflix</h2>
+                <div class="relative">
+                    <div class="flex space-x-4 overflow-x-auto scroll-container content-row pb-4" id="popular-row">
+                        <div class="flex-shrink-0 w-64 thumbnail-hover cursor-pointer">
+                            <div class="relative group">
+                                <img src="./Netflix - Watch TV Shows Online, Watch Movies Online_files/search-image(10)" alt="Squid Game" class="w-full h-36 object-cover object-top rounded">
+                                <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all rounded"></div>
+                                <div class="absolute top-2 left-2">
+                                    <span class="bg-primary text-white text-xs px-2 py-1 rounded">#1</span>
+                                </div>
+                                <div class="absolute bottom-2 left-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <div class="w-8 h-8 bg-white rounded-full flex items-center justify-center">
+                                        <i class="ri-play-fill text-black"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="mt-2 font-medium">Squid Game</h3>
+                        </div>
+                        
+                        <div class="flex-shrink-0 w-64 thumbnail-hover cursor-pointer">
+                            <div class="relative group">
+                                <img src="./Netflix - Watch TV Shows Online, Watch Movies Online_files/search-image(11)" alt="Queen&#39;s Gambit" class="w-full h-36 object-cover object-top rounded">
+                                <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all rounded"></div>
+                                <div class="absolute top-2 left-2">
+                                    <span class="bg-primary text-white text-xs px-2 py-1 rounded">#2</span>
+                                </div>
+                                <div class="absolute bottom-2 left-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <div class="w-8 h-8 bg-white rounded-full flex items-center justify-center">
+                                        <i class="ri-play-fill text-black"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="mt-2 font-medium">The Queen's Gambit</h3>
+                        </div>
+                        
+                        <div class="flex-shrink-0 w-64 thumbnail-hover cursor-pointer">
+                            <div class="relative group">
+                                <img src="./Netflix - Watch TV Shows Online, Watch Movies Online_files/search-image(12)" alt="Lupin" class="w-full h-36 object-cover object-top rounded">
+                                <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all rounded"></div>
+                                <div class="absolute top-2 left-2">
+                                    <span class="bg-primary text-white text-xs px-2 py-1 rounded">#3</span>
+                                </div>
+                                <div class="absolute bottom-2 left-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <div class="w-8 h-8 bg-white rounded-full flex items-center justify-center">
+                                        <i class="ri-play-fill text-black"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="mt-2 font-medium">Lupin</h3>
+                        </div>
+                        
+                        <div class="flex-shrink-0 w-64 thumbnail-hover cursor-pointer">
+                            <div class="relative group">
+                                <img src="./Netflix - Watch TV Shows Online, Watch Movies Online_files/search-image(13)" alt="Our Planet" class="w-full h-36 object-cover object-top rounded">
+                                <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all rounded"></div>
+                                <div class="absolute top-2 left-2">
+                                    <span class="bg-primary text-white text-xs px-2 py-1 rounded">#4</span>
+                                </div>
+                                <div class="absolute bottom-2 left-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <div class="w-8 h-8 bg-white rounded-full flex items-center justify-center">
+                                        <i class="ri-play-fill text-black"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="mt-2 font-medium">Our Planet</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h2 class="text-2xl font-semibold mb-6">Netflix Originals</h2>
+                <div class="relative">
+                    <div class="flex space-x-4 overflow-x-auto scroll-container content-row pb-4" id="originals-row">
+                        <div class="flex-shrink-0 w-64 thumbnail-hover cursor-pointer">
+                            <div class="relative group">
+                                <img src="./Netflix - Watch TV Shows Online, Watch Movies Online_files/search-image(14)" alt="House of Cards" class="w-full h-36 object-cover object-top rounded">
+                                <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all rounded"></div>
+                                <div class="absolute bottom-2 left-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <div class="w-8 h-8 bg-white rounded-full flex items-center justify-center">
+                                        <i class="ri-play-fill text-black"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="mt-2 font-medium">House of Cards</h3>
+                        </div>
+                        
+                        <div class="flex-shrink-0 w-64 thumbnail-hover cursor-pointer">
+                            <div class="relative group">
+                                <img src="./Netflix - Watch TV Shows Online, Watch Movies Online_files/search-image(15)" alt="Orange is the New Black" class="w-full h-36 object-cover object-top rounded">
+                                <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all rounded"></div>
+                                <div class="absolute bottom-2 left-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <div class="w-8 h-8 bg-white rounded-full flex items-center justify-center">
+                                        <i class="ri-play-fill text-black"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="mt-2 font-medium">Orange is the New Black</h3>
+                        </div>
+                        
+                        <div class="flex-shrink-0 w-64 thumbnail-hover cursor-pointer">
+                            <div class="relative group">
+                                <img src="./Netflix - Watch TV Shows Online, Watch Movies Online_files/search-image(16)" alt="Narcos" class="w-full h-36 object-cover object-top rounded">
+                                <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all rounded"></div>
+                                <div class="absolute bottom-2 left-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <div class="w-8 h-8 bg-white rounded-full flex items-center justify-center">
+                                        <i class="ri-play-fill text-black"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="mt-2 font-medium">Narcos</h3>
+                        </div>
+                        
+                        <div class="flex-shrink-0 w-64 thumbnail-hover cursor-pointer">
+                            <div class="relative group">
+                                <img src="./Netflix - Watch TV Shows Online, Watch Movies Online_files/search-image(17)" alt="Mindhunter" class="w-full h-36 object-cover object-top rounded">
+                                <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all rounded"></div>
+                                <div class="absolute bottom-2 left-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <div class="w-8 h-8 bg-white rounded-full flex items-center justify-center">
+                                        <i class="ri-play-fill text-black"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="mt-2 font-medium">Mindhunter</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 py-16 px-8 mt-16">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex space-x-6 mb-8">
+                <div class="w-6 h-6 flex items-center justify-center">
+                    <i class="ri-facebook-fill text-gray-400 hover:text-white cursor-pointer"></i>
+                </div>
+                <div class="w-6 h-6 flex items-center justify-center">
+                    <i class="ri-instagram-line text-gray-400 hover:text-white cursor-pointer"></i>
+                </div>
+                <div class="w-6 h-6 flex items-center justify-center">
+                    <i class="ri-twitter-fill text-gray-400 hover:text-white cursor-pointer"></i>
+                </div>
+                <div class="w-6 h-6 flex items-center justify-center">
+                    <i class="ri-youtube-fill text-gray-400 hover:text-white cursor-pointer"></i>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-8">
+                <div class="space-y-3">
+                    <a href="https://readdy.link/share/c204ff566e973a929e4dfc56d1578d18#" class="block text-gray-400 hover:text-white text-sm">FAQ</a>
+                    <a href="https://readdy.link/share/c204ff566e973a929e4dfc56d1578d18#" class="block text-gray-400 hover:text-white text-sm">Investor Relations</a>
+                    <a href="https://readdy.link/share/c204ff566e973a929e4dfc56d1578d18#" class="block text-gray-400 hover:text-white text-sm">Privacy</a>
+                    <a href="https://readdy.link/share/c204ff566e973a929e4dfc56d1578d18#" class="block text-gray-400 hover:text-white text-sm">Speed Test</a>
+                </div>
+                <div class="space-y-3">
+                    <a href="https://readdy.link/share/c204ff566e973a929e4dfc56d1578d18#" class="block text-gray-400 hover:text-white text-sm">Help Center</a>
+                    <a href="https://readdy.link/share/c204ff566e973a929e4dfc56d1578d18#" class="block text-gray-400 hover:text-white text-sm">Jobs</a>
+                    <a href="https://readdy.link/share/c204ff566e973a929e4dfc56d1578d18#" class="block text-gray-400 hover:text-white text-sm">Cookie Preferences</a>
+                    <a href="https://readdy.link/share/c204ff566e973a929e4dfc56d1578d18#" class="block text-gray-400 hover:text-white text-sm">Legal Notices</a>
+                </div>
+                <div class="space-y-3">
+                    <a href="https://readdy.link/share/c204ff566e973a929e4dfc56d1578d18#" class="block text-gray-400 hover:text-white text-sm">Account</a>
+                    <a href="https://readdy.link/share/c204ff566e973a929e4dfc56d1578d18#" class="block text-gray-400 hover:text-white text-sm">Ways to Watch</a>
+                    <a href="https://readdy.link/share/c204ff566e973a929e4dfc56d1578d18#" class="block text-gray-400 hover:text-white text-sm">Corporate Information</a>
+                    <a href="https://readdy.link/share/c204ff566e973a929e4dfc56d1578d18#" class="block text-gray-400 hover:text-white text-sm">Only on Netflix</a>
+                </div>
+                <div class="space-y-3">
+                    <a href="https://readdy.link/share/c204ff566e973a929e4dfc56d1578d18#" class="block text-gray-400 hover:text-white text-sm">Media Center</a>
+                    <a href="https://readdy.link/share/c204ff566e973a929e4dfc56d1578d18#" class="block text-gray-400 hover:text-white text-sm">Terms of Use</a>
+                    <a href="https://readdy.link/share/c204ff566e973a929e4dfc56d1578d18#" class="block text-gray-400 hover:text-white text-sm">Contact Us</a>
+                </div>
+            </div>
+            
+            <div class="mb-6">
+                <button class="border border-gray-600 text-gray-400 px-4 py-2 text-sm hover:border-gray-400 transition-colors">
+                    English
+                </button>
+            </div>
+            
+            <p class="text-gray-400 text-sm">Netflix United States</p>
+        </div>
+    </footer>
+
+    <script type="text/javascript" crossorigin="anonymous" src="./Netflix - Watch TV Shows Online, Watch Movies Online_files/surveys.js.download"></script><script type="text/javascript" crossorigin="anonymous" src="./Netflix - Watch TV Shows Online, Watch Movies Online_files/dead-clicks-autocapture.js.download"></script><script type="text/javascript" crossorigin="anonymous" src="./Netflix - Watch TV Shows Online, Watch Movies Online_files/config.js.download"></script><script id="scroll-functionality">
+        document.addEventListener('DOMContentLoaded', function() {
+            const rows = document.querySelectorAll('.content-row');
+            
+            rows.forEach(row => {
+                let isScrolling = false;
+                
+                row.addEventListener('wheel', function(e) {
+                    if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+                    
+                    e.preventDefault();
+                    
+                    if (!isScrolling) {
+                        isScrolling = true;
+                        
+                        const scrollAmount = e.deltaY > 0 ? 300 : -300;
+                        row.scrollBy({
+                            left: scrollAmount,
+                            behavior: 'smooth'
+                        });
+                        
+                        setTimeout(() => {
+                            isScrolling = false;
+                        }, 300);
+                    }
+                });
+            });
+        });
+    </script>
+
+    <script id="thumbnail-interactions">
+        document.addEventListener('DOMContentLoaded', function() {
+            const thumbnails = document.querySelectorAll('.thumbnail-hover');
+            
+            thumbnails.forEach(thumbnail => {
+                thumbnail.addEventListener('mouseenter', function() {
+                    this.style.zIndex = '20';
+                });
+                
+                thumbnail.addEventListener('mouseleave', function() {
+                    this.style.zIndex = '10';
+                });
+            });
+        });
+    </script>
+
+    <script id="header-scroll-effect">
+        document.addEventListener('DOMContentLoaded', function() {
+            const header = document.querySelector('header');
+            let lastScrollY = window.scrollY;
+            
+            window.addEventListener('scroll', function() {
+                const currentScrollY = window.scrollY;
+                
+                if (currentScrollY > 100) {
+                    header.classList.add('bg-black');
+                    header.classList.remove('bg-opacity-90');
+                } else {
+                    header.classList.remove('bg-black');
+                    header.classList.add('bg-opacity-90');
+                }
+                
+                lastScrollY = currentScrollY;
+            });
+        });
+    </script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = 'rw7Ms4kXnTEQlcKNnqV-vg';
+    window.host = 'readdy.ai';
+</script>
+<script src="./Netflix - Watch TV Shows Online, Watch Movies Online_files/share.js.download"></script>
+<div id="watermark" class="group" style="position: fixed; bottom: 48px; right: 46px; width: 184px; height: 39px; background-color: rgb(240, 240, 240); border-style: solid; border-width: 3px; border-radius: 12px; border-image-slice: 3; border-image-width: 3px; border-image-outset: 0; border-color: rgb(229, 231, 235); display: flex; align-items: center; justify-content: center; cursor: pointer;"><div class="designed-by" style="color: rgb(93, 93, 93); font-family: &quot;Secular One&quot;; font-size: 12px; line-height: 20px; font-weight: 400; padding-left: 12px;">Designed by</div><img src="./Netflix - Watch TV Shows Online, Watch Movies Online_files/watermark.png" style="width: 86px; margin-left: 0px;"></div></body></html>
